@@ -423,15 +423,63 @@
   </url>
   <url>
     <loc>https://scan2sheets.app/orca-scan-alternative</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/orca-scan-alternative" />
+  </url>
+  <url>
+    <loc>https://scan2sheets.app/fr/orca-scan-alternative</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/orca-scan-alternative" />
+  </url>
+  <url>
+    <loc>https://scan2sheets.app/es/orca-scan-alternative</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/orca-scan-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/orca-scan-alternative" />
   </url>
   <url>
     <loc>https://scan2sheets.app/appsheet-barcode-alternative</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+  </url>
+  <url>
+    <loc>https://scan2sheets.app/fr/appsheet-barcode-alternative</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+  </url>
+  <url>
+    <loc>https://scan2sheets.app/es/appsheet-barcode-alternative</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/appsheet-barcode-alternative" />
   </url>
   <url>
     <loc>https://scan2sheets.app/fr/</loc>

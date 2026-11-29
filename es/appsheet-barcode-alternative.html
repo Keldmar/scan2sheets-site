@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alternativa Más Simple a AppSheet para Escanear Códigos de Barras en Google Sheets (2026) | SheetScan</title>
+  <meta name="description" content="¿Cansado de configurar acciones, vistas y fórmulas en AppSheet solo para escanear códigos de barras en Google Sheets? SheetScan se conecta en 30 segundos con Auto +1 y modo offline." />
+  <meta name="theme-color" content="#0F0C1A" />
+  <meta name="google-site-verification" content="l_DCAVC1ZjNH4PBwGRF1wwJ4GbD1l4B45DbPYoK3d3U" />
+
+  <link rel="canonical" href="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+  <link rel="alternate" hreflang="en" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+  <link rel="alternate" hreflang="fr" href="https://scan2sheets.app/fr/appsheet-barcode-alternative" />
+  <link rel="alternate" hreflang="es" href="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+  <link rel="alternate" hreflang="x-default" href="https://scan2sheets.app/appsheet-barcode-alternative" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://scan2sheets.app/es/appsheet-barcode-alternative" />
+  <meta property="og:site_name" content="SheetScan / Scan2Sheets" />
+  <meta property="og:title" content="Alternativa Más Simple a AppSheet para Escanear Códigos de Barras en Google Sheets (2026) | SheetScan" />
+  <meta property="og:description" content="¿Cansado de configurar acciones, vistas y fórmulas en AppSheet solo para escanear códigos de barras en Google Sheets? SheetScan se conecta en 30 segundos con Auto +1 y modo offline." />
+  <meta property="og:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alternativa Más Simple a AppSheet para Escanear Códigos de Barras en Google Sheets (2026) | SheetScan" />
+  <meta name="twitter:description" content="¿Cansado de configurar acciones, vistas y fórmulas en AppSheet solo para escanear códigos de barras en Google Sheets? SheetScan se conecta en 30 segundos con Auto +1 y modo offline." />
+  <meta name="twitter:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-68PBXWT4SV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-68PBXWT4SV');
+  </script>
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Por qué elegir SheetScan en lugar de AppSheet para inventario por código de barras?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AppSheet exige diseñar formularios y expresiones para sumar cantidades y buscar SKUs. SheetScan está hecho a medida: conectas tu Google Sheet en 30 segundos, buscas entre 100,000 filas en menos de 10 ms y sumas +1 sin tocar la pantalla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesito escribir fórmulas o Google Apps Script?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SheetScan detecta tus columnas automáticamente y actualiza cantidades y fecha/hora (Auto-Timestamp) sin scripts."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0F0C1A;
+      --bg-card: #181424;
+      --surface-variant: #231D38;
+      --border-color: #2C2642;
+      --border-accent: rgba(179, 157, 250, 0.3);
+      --primary: #B39DFA;
+      --primary-accent: #7B52E8;
+      --secondary-green: #7EC891;
+      --text-main: #FAFAFF;
+      --text-muted: #C9C4D4;
+      --text-subtle: #8E88A0;
+      --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg-dark); color: var(--text-main); font-family: var(--font-main); line-height: 1.65; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 1.5rem; }
+    header { border-bottom: 1px solid var(--border-color); background: rgba(15, 12, 26, 0.9); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 20; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { display: flex; align-items: center; gap: 0.7rem; font-weight: 800; font-size: 1.2rem; color: var(--text-main); }
+    .logo img { width: 34px; height: 34px; border-radius: 9px; }
+    .nav-cta { background: linear-gradient(135deg, var(--primary-accent), #9B72FF); color: #fff; padding: 0.65rem 1.25rem; border-radius: 12px; font-weight: 700; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 0.5rem; }
+    .nav-cta:hover { text-decoration: none; opacity: 0.94; }
+    .hero { padding: 4.5rem 0 2.5rem; text-align: center; }
+    .badge { display: inline-block; background: rgba(123, 82, 232, 0.2); border: 1px solid var(--border-accent); color: var(--primary); padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 1.25rem; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); line-height: 1.15; font-weight: 800; margin-bottom: 1.2rem; }
+    .hero p { color: var(--text-muted); font-size: 1.1rem; max-width: 720px; margin: 0 auto 2rem; }
+    .cta-row { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-secondary { background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-main); padding: 0.75rem 1.35rem; border-radius: 12px; font-weight: 600; }
+    section { padding: 2.5rem 0; }
+    h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 1.2rem; }
+    .table-wrap { overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 18px; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
+    th, td { padding: 1rem 1.2rem; text-align: left; border-bottom: 1px solid var(--border-color); font-size: 0.95rem; }
+    th { background: var(--surface-variant); color: var(--text-main); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .win { color: var(--secondary-green); font-weight: 600; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.5rem; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 0.75rem; color: var(--primary); }
+    .card ul { padding-left: 1.2rem; color: var(--text-muted); }
+    .card li { margin-bottom: 0.5rem; }
+    .video-box { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 18px; border: 1px solid var(--border-color); background: #000; }
+    .video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .faq-item { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 0.9rem; }
+    .faq-item h3 { font-size: 1.05rem; margin-bottom: 0.45rem; color: var(--text-main); }
+    .faq-item p { color: var(--text-muted); font-size: 0.95rem; }
+    footer { border-top: 1px solid var(--border-color); padding: 2.5rem 0; margin-top: 2rem; color: var(--text-subtle); font-size: 0.9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+    .foot-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="/es/" class="logo">
+        <img src="/assets/app-icon.png" alt="SheetScan icon" />
+        <span>SheetScan</span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Des_appsheet_alt%26utm_content%3Dnav_cta" data-placement="nav_cta" target="_blank" rel="noopener noreferrer" class="nav-cta">Descargar SheetScan</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Comparativa • 2026</span>
+      <h1>SheetScan vs AppSheet: Escáner Listo para Usar en Google Sheets</h1>
+      <p>AppSheet es una gran plataforma no-code, pero armar un escáner rápido de inventario lleva horas de expresiones, vistas y acciones. <strong>SheetScan</strong> funciona en 30 segundos sin programar nada.</p>
+      <div class="cta-row">
+        <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Des_appsheet_alt%26utm_content%3Dhero_cta" data-placement="hero_cta" target="_blank" rel="noopener noreferrer" class="nav-cta" style="padding:0.85rem 1.6rem; font-size:1rem;">Empezar Gratis en Android</a>
+        <a href="/es/how-to-scan-barcodes-into-google-sheets" class="btn-secondary">Guía Rápida (30 seg)</a>
+      </div>
+      <div class="ios-interest-wrap" style="margin-top:0.95rem; font-size:0.88rem; color:var(--text-subtle);"><button type="button" class="ios-interest-btn" style="background:none;border:none;padding:0;color:var(--text-muted);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;" onclick="var p=this.parentElement;if(typeof gtag==='function'){gtag('event','ios_waitlist_click',{event_category:'demand_test',event_label:window.location.pathname,page_lang:'es'});}p.innerHTML='<span style=&quot;color:var(--secondary-green);font-weight:600;&quot;>✓ ¡Voto registrado! ¿Quieres acceso beta?</span> <a href=&quot;mailto:yahnencko.sasha@gmail.com?subject=SheetScan%20iOS%20Waitlist&body=Hi%2C%20please%20notify%20me%20when%20SheetScan%20launches%20on%20iOS!&quot; style=&quot;color:var(--primary);margin-left:0.4rem;text-decoration:underline;&quot;>Enviar email →</a>';">¿Usas iPhone? Avísame cuando salga en iOS →</button></div>
+    </section>
+
+    <section>
+      <h2>Comparativa Cara a Cara</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>SheetScan (Scan2Sheets)</th>
+              <th>Google AppSheet</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tiempo hasta el 1er escaneo</strong></td>
+              <td class="win">~30 segundos (plantillas en 1 toque o esquema automático)</td>
+              <td>1 a 4 horas configurando tablas, slices, vistas y acciones</td>
+            </tr>
+            <tr>
+              <td><strong>Conteo Continuo Auto +1</strong></td>
+              <td class="win">Botón nativo manos libres (la cámara nunca se cierra)</td>
+              <td>Requiere auto-reapertura de formularios y acciones propias</td>
+            </tr>
+            <tr>
+              <td><strong>Velocidad del Escáner</strong></td>
+              <td class="win">CameraX + ML Kit nativo con vibración instantánea</td>
+              <td>Escáner dentro de formulario; requiere tocar Guardar</td>
+            </tr>
+            <tr>
+              <td><strong>Hojas Grandes (100k filas)</strong></td>
+              <td class="win">Caché local SQLite (&lt;10ms por búsqueda)</td>
+              <td>La sincronización se ralentiza en hojas grandes</td>
+            </tr>
+            <tr>
+              <td><strong>Uso Sin Internet</strong></td>
+              <td class="win">Arquitectura offline-first con cola sin pérdida de datos</td>
+              <td>Requiere configuración manual del modo offline</td>
+            </tr>
+            <tr>
+              <td><strong>Precio</strong></td>
+              <td class="win">Gratis (20/día) • Pro $4.99/mes o $29.99/año</td>
+              <td>$5–$10/usuario/mes para apps desplegadas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>¿Cuál Te Conviene Elegir?</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Elige SheetScan si...</h3>
+          <ul>
+            <li>Solo necesitas <strong>escanear códigos de barras y QR a Google Sheets</strong> rápido sin perder horas configurando AppSheet.</li>
+            <li>Haces inventarios rápidos con conteo continuo <strong>Auto +1</strong>.</li>
+            <li>Tu hoja tiene <strong>10,000 a 100,000 filas</strong> y necesitas velocidad offline real.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Elige AppSheet si...</h3>
+          <ul>
+            <li>Necesitas una app compleja con múltiples tablas relacionales, aprobaciones o generación de facturas PDF.</li>
+            <li>Requieres acceso simultáneo desde iOS y navegador Web con filtros por rol.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mira SheetScan en Acción (Demo 42s)</h2>
+      <div class="video-box">
+        <iframe src="https://www.youtube-nocookie.com/embed/fHZtGRuw0dE?rel=0" title="SheetScan Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section>
+      <h2>Preguntas Frecuentes</h2>
+      <div class="faq-item">
+        <h3>¿Por qué elegir SheetScan en lugar de AppSheet para inventario por código de barras?</h3>
+        <p>AppSheet exige diseñar formularios y expresiones para sumar cantidades y buscar SKUs. SheetScan está hecho a medida: conectas tu Google Sheet en 30 segundos, buscas entre 100,000 filas en menos de 10 ms y sumas +1 sin tocar la pantalla.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Necesito escribir fórmulas o Google Apps Script?</h3>
+        <p>No. SheetScan detecta tus columnas automáticamente y actualiza cantidades y fecha/hora (Auto-Timestamp) sin scripts.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>SheetScan / Scan2Sheets &copy; 2026</div>
+    <div class="foot-links">
+      <a href="/es/">Inicio</a>
+      <a href="/es/orca-scan-alternative">vs Orca Scan</a>
+      <a href="/es/how-to-scan-barcodes-into-google-sheets">Guía de Escaneo</a>
+      <a href="/es/google-sheets-barcode-inventory-template">Plantilla Inventario</a>
+      <a href="/es/privacy">Privacidad</a>
+      <a href="/appsheet-barcode-alternative">English</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href*="play.google.com"]').forEach(function(link) {
+      link.addEventListener('click', function() {
+        if (typeof gtag === 'function') {
+          gtag('event', 'click_google_play', { event_category: 'conversion', event_label: window.location.pathname, button_placement: link.getAttribute('data-placement') || 'cta', page_campaign: 'es_appsheet_alt' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

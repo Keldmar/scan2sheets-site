@@ -783,11 +783,12 @@
 
   <main class="container" style="max-width:860px; padding: 4rem 1.5rem;">
     <h1 style="font-size:2.4rem; font-weight:800; margin-bottom:1.5rem; letter-spacing:-0.02em;">Privacy Policy</h1>
+    <p style="color:var(--text-subtle); font-size:0.9rem; margin-top:-0.75rem; margin-bottom:1.25rem;">Last updated: December 14, 2026</p>
     <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.7; margin-bottom:2rem;">This Privacy Policy applies to the mobile application <strong>Barcode Scanner to Sheets &amp; QR</strong> (also known as <strong>SheetScan</strong> / <strong>Scan2Sheets</strong>, package name: <code>com.sheetscan.app</code>), developed and published by <strong>Keldmar</strong> (Oleksandr Yakhnenko) as a free/freemium service.</p>
 
     <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:2rem 2.5rem; margin-bottom:2rem;">
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">What the Application Does</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">SheetScan allows users to scan barcodes and QR codes using their mobile device camera and write the scanned data directly into their own Google Sheets spreadsheets in real-time. To do this, the Application authenticates the user with their Google account and communicates directly with the official Google Sheets API.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">SheetScan allows users to scan barcodes and QR codes using their mobile device camera and write the scanned data directly into their own Google Sheets spreadsheets in real-time, as well as optionally extract structured tables from photos or screenshots (Photo Import) to import into Google Sheets or export locally to CSV/XLSX. To sync with spreadsheets, the Application authenticates the user with their Google account and communicates directly with the official Google Sheets API.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Direct Google Sheets API &amp; Permissions</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:0.75rem;">When you sign in with Google, SheetScan requests only the necessary OAuth scopes to read and update your chosen spreadsheets:</p>
@@ -798,13 +799,16 @@
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;"><strong>Zero Developer Server:</strong> SheetScan operates in client-only mode. All API calls travel directly between your phone and Google's official HTTPS endpoints (<code>sheets.googleapis.com</code>). We run no intermediary backend servers, and we never view, intercept, log, or store your spreadsheet data or Google account credentials.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Camera Usage</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">The camera permission is used solely on-device by Google ML Kit to detect and decode barcode/QR symbols in real-time. Images and video feeds are never recorded, saved, or transmitted over the network.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">For barcode and QR scanning, camera frames are processed 100% on-device by Google ML Kit in real-time — video feeds are never recorded, saved, or transmitted over the network. Camera or gallery access for optional Photo Import is triggered only when you explicitly choose to capture or select a document photo.</p>
+
+      <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">AI Photo-to-Table Processing (Firebase AI Logic / Google Gemini API)</h2>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">When you explicitly select or capture table photos and tap Recognize, downscaled images are transmitted ephemerally over encrypted HTTPS directly to Google's paid Gemini API via Firebase AI Logic solely to extract structured table rows and columns. Images are never stored on any developer server; temporary local preview and exported CSV/XLSX files remain inside the app's private on-device cache and are automatically pruned. Under Google's Paid Gemini API and Google Cloud Data Processing terms, your submitted images and extracted text are <strong>not used to train Google's AI models</strong> and are not reviewed by humans for model improvement.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Offline Storage (Room SQLite)</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">When you scan items offline, data is queued locally in a secure, sandboxed SQLite database on your device. Once an internet connection is re-established, the queue syncs directly to your Google Sheet.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Third-Party Services</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">The Application integrates standard Google Play Services, Firebase Crashlytics (for anonymous crash reporting), and Google Play In-App Billing (for optional Pro subscriptions). None of these services have access to your Google Sheets data.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">The Application integrates Google Play Services, Firebase AI Logic (Google Gemini API, used only for optional Photo Import), Firebase App Check (Play Integrity attestation), Firebase Crashlytics (anonymous crash reporting), Firebase Analytics &amp; Remote Config, and Google Play In-App Billing (for optional Pro subscriptions). None of these services have access to your Google Sheets spreadsheets or OAuth tokens.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Contact Developer</h2>
       <p style="color:var(--text-muted); line-height:1.7;">If you have any questions or data requests, please contact the developer directly at <a href="mailto:yahnencko.sasha@gmail.com">yahnencko.sasha@gmail.com</a>.</p>

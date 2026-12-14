@@ -783,11 +783,12 @@
 
   <main class="container" style="max-width:860px; padding: 4rem 1.5rem;">
     <h1 style="font-size:2.4rem; font-weight:800; margin-bottom:1.5rem; letter-spacing:-0.02em;">Політика конфіденційності</h1>
+    <p style="color:var(--text-subtle); font-size:0.9rem; margin-top:-0.75rem; margin-bottom:1.25rem;">Останнє оновлення: 14 грудня 2026</p>
     <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.7; margin-bottom:2rem;">Ця Політика конфіденційності стосується мобільного додатку <strong>Barcode Scanner to Sheets &amp; QR</strong> (SheetScan / Scan2Sheets, пакет: <code>com.sheetscan.app</code>), розробленого та опублікованого розробником <strong>Keldmar</strong> (Oleksandr Yakhnenko).</p>
 
     <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:2rem 2.5rem; margin-bottom:2rem;">
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Призначення та робота додатку</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">SheetScan дозволяє сканувати штрихкоди та QR-коди камерою смартфону і записувати дані безпосередньо у вибрані вами Google Таблиці в режимі реального часу через офіційний Google Sheets API.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">SheetScan дозволяє сканувати штрихкоди та QR-коди камерою смартфону і записувати дані безпосередньо у вибрані вами Google Таблиці в режимі реального часу через офіційний Google Sheets API, а також за бажанням розпізнавати таблиці з фото чи скріншотів (Photo Import) для імпорту в Google Таблиці або локального експорту у CSV/XLSX.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Робота з Google Sheets API та дозволи</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:0.75rem;">Під час входу через обліковий запис Google додаток запитує лише необхідні дозволи OAuth:</p>
@@ -798,13 +799,16 @@
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;"><strong>Жодних сторонніх серверів:</strong> SheetScan працює без посередників. Усі запити прямують виключно між вашим телефоном та серверами Google по захищеному протоколу HTTPS. Ми не збираємо, не бачимо і не зберігаємо вміст ваших таблиць чи облікові дані.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Використання камери</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Дозвіл на використання камери необхідний виключно для розпізнавання символів штрихкоду на пристрої за допомогою Google ML Kit. Відеопотік чи фотографії не записуються і нікуди не передаються.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Під час сканування штрихкодів та QR-кодів камера обробляє кадри на 100% локально на пристрої через Google ML Kit — відеопотік ніколи не записується, не зберігається і не передається мережею. Доступ до камери чи галереї для опціонального імпорту таблиць із фото використовується лише тоді, коли ви самі обираєте або фотографуєте документ.</p>
+
+      <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">AI-розпізнавання таблиць із фото (Firebase AI Logic / Google Gemini API)</h2>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Коли ви самостійно обираєте або фотографуєте таблицю й натискаєте «Розпізнати», зменшені зображення тимчасово (ефемерно) передаються зашифрованим каналом HTTPS безпосередньо до платного Google Gemini API через Firebase AI Logic виключно для вилучення структурованих рядків і колонок. Фото не зберігаються на жодних серверах розробника; тимчасові локальні прев'ю та експортовані файли CSV/XLSX залишаються лише у приватному кеші додатку на пристрої й автоматично очищуються. Згідно з умовами платного Gemini API та Google Cloud Data Processing, передані зображення та розпізнаний текст <strong>не використовуються для навчання AI-моделей Google</strong> і не переглядаються людьми для покращення моделей.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Робота офлайн (Room SQLite)</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">У разі відсутності інтернету скани зберігаються у внутрішній базі даних Room на пристрої. Після відновлення зв'язку додаток синхронізує чергу без втрати жодного запису.</p>
 
-      <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Сторонні бібліотеки</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Додаток використовує Google Play Services, Firebase Crashlytics (анонімні звіти про збої) та Google Play In-App Billing (для придбання Pro версії). Жоден із цих сервісів не має доступу до ваших таблиць.</p>
+      <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Сторонні бібліотеки та сервіси</h2>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Додаток використовує Google Play Services, Firebase AI Logic (Google Gemini API — лише для опціонального імпорту таблиць із фото), Firebase App Check (перевірка цілісності через Play Integrity), Firebase Crashlytics (анонімні звіти про збої), Firebase Analytics і Remote Config, а також Google Play In-App Billing (для придбання Pro версії). Жоден із цих сервісів не має доступу до ваших Google Таблиць чи токенів OAuth.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Зв'язок з розробником</h2>
       <p style="color:var(--text-muted); line-height:1.7;">З будь-яких питань пишіть безпосередньо розробнику на пошту: <a href="mailto:yahnencko.sasha@gmail.com">yahnencko.sasha@gmail.com</a>.</p>

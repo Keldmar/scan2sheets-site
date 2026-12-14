@@ -783,11 +783,12 @@
 
   <main class="container" style="max-width:860px; padding: 4rem 1.5rem;">
     <h1 style="font-size:2.4rem; font-weight:800; margin-bottom:1.5rem; letter-spacing:-0.02em;">Política de Privacidade</h1>
+    <p style="color:var(--text-subtle); font-size:0.9rem; margin-top:-0.75rem; margin-bottom:1.25rem;">Última atualização: 14 de dezembro de 2026</p>
     <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.7; margin-bottom:2rem;">Esta Política de Privacidade se aplica ao aplicativo <strong>Barcode Scanner to Sheets &amp; QR</strong> (SheetScan / Scan2Sheets, pacote: <code>com.sheetscan.app</code>), desenvolvido e publicado por <strong>Keldmar</strong> (Oleksandr Yakhnenko).</p>
 
     <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:2rem 2.5rem; margin-bottom:2rem;">
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">O que o aplicativo faz?</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">O SheetScan permite escanear códigos de barras e QR codes com a câmera do celular e registrar os dados diretamente nas suas planilhas do Google Planilhas em tempo real, conectando-se diretamente à API oficial do Google.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">O SheetScan permite escanear códigos de barras e QR codes com a câmera do celular e registrar os dados diretamente nas suas planilhas do Google Planilhas em tempo real, além de extrair opcionalmente tabelas estruturadas de fotos ou capturas de tela (Importação por foto) para importar no Google Planilhas ou exportar localmente em CSV/XLSX, conectando-se diretamente à API oficial do Google.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">API do Google Planilhas e Permissões</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:0.75rem;">Ao fazer login com o Google, o SheetScan solicita apenas os escopos indispensáveis:</p>
@@ -798,13 +799,16 @@
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;"><strong>Sem Servidores Terceiros:</strong> O SheetScan funciona diretamente no seu aparelho. As chamadas de rede vão direto do celular para os servidores oficiais do Google via HTTPS seguro. Não possuímos servidores que interceptem ou armazenem seus dados.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Uso da Câmera</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">A câmera é usada apenas para leitura ótica dos códigos via Google ML Kit no próprio aparelho. Nenhuma foto ou vídeo é gravado ou enviado para a internet.</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Para leitura de códigos de barras e QR codes, o Google ML Kit processa os quadros 100% localmente no aparelho em tempo real — vídeos nunca são gravados, salvos ou transmitidos pela rede. O acesso à câmera ou galeria para a Importação por foto opcional ocorre apenas quando você escolhe capturar ou selecionar um documento.</p>
+
+      <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Extração de tabelas de fotos com IA (Firebase AI Logic / Google Gemini API)</h2>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Quando você seleciona ou fotografa tabelas explicitamente e toca em Reconhecer, imagens reduzidas são enviadas de forma efêmera por HTTPS criptografado diretamente à API paga do Google Gemini via Firebase AI Logic apenas para extrair linhas e colunas estruturadas. As imagens nunca são armazenadas em servidores do desenvolvedor; pré-visualizações locais temporárias e arquivos CSV/XLSX exportados permanecem no cache privado do app no aparelho e são limpos automaticamente. Nos termos da API paga do Gemini e do Google Cloud Data Processing, as imagens enviadas e o texto extraído <strong>não são usados para treinar os modelos de IA do Google</strong> e não são revisados por humanos para melhoria de modelos.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Armazenamento Offline (Room SQLite)</h2>
       <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">Ao escanear sem conexão, os registros ficam salvos no banco local do app. Assim que a internet voltar, a sincronização é feita automaticamente com sua planilha.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Serviços de Terceiros</h2>
-      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">O app utiliza Google Play Services, Firebase Crashlytics (relatórios de erros anônimos) e Google Play Billing (assinaturas Pro).</p>
+      <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem;">O app utiliza Google Play Services, Firebase AI Logic (Google Gemini API, apenas para a importação opcional por foto), Firebase App Check (verificação Play Integrity), Firebase Crashlytics (relatórios de erros anônimos), Firebase Analytics e Remote Config, e Google Play Billing (assinaturas Pro). Nenhum desses serviços tem acesso às suas planilhas do Google Planilhas ou tokens OAuth.</p>
 
       <h2 style="font-size:1.4rem; font-weight:700; color:var(--primary); margin-bottom:0.75rem;">Contato</h2>
       <p style="color:var(--text-muted); line-height:1.7;">Em caso de dúvidas, entre em contato pelo e-mail <a href="mailto:yahnencko.sasha@gmail.com">yahnencko.sasha@gmail.com</a>.</p>

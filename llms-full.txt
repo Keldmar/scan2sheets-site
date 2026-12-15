@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-**SheetScan** (web domain: `https://scan2sheets.app`, package name: `com.sheetscan.app`) is an offline-first Android application designed to bridge the physical world and cloud spreadsheets. It turns any Android smartphone camera into an enterprise-grade barcode and QR code terminal that reads, writes, searches, and updates rows in **Google Sheets** in real-time or offline.
+**SheetScan** (web domain: `https://scan2sheets.app`, package name: `com.sheetscan.app`, v3.3) is an offline-first Android application designed to bridge the physical world and cloud spreadsheets. It turns any Android smartphone camera into an enterprise-grade barcode and QR code terminal that reads, writes, searches, and updates rows in **Google Sheets** in real-time or offline — and uses AI Photo Import to convert photos of paper tables and price lists into Google Sheets, Excel (`.xlsx`), or `.csv`.
 
 - **Developer:** SheetScan Team
 - **Platform:** Android 8.0+ (Oreo, API 26) through Android 16 (API 36)
@@ -23,6 +23,7 @@ SheetScan does **not** rely on intermediary third-party backend servers or cloud
 - Authentication is handled natively via **Google Identity & Credential Manager**.
 - All spreadsheet queries and row updates execute directly between the Android device and Google's official **Google Sheets API v4** and **Google Drive API v3**.
 - User spreadsheet data remains strictly inside the user's private Google Drive storage.
+- Optional **AI Photo-to-Table Import** transmits selected photos transiently over encrypted HTTPS via **Firebase AI Logic (Google Gemini API)** solely to extract structured table rows and never stores user images.
 
 ### 2.2 Offline-First with SQLite Room DB
 - Every connected spreadsheet is cached locally on disk in a structured **Room Database**.
@@ -40,9 +41,9 @@ Scanning is powered by Google ML Kit and AndroidX CameraX:
 
 ## 3. Key Operating Modes
 
-### 3.1 Continuous Auto-Increment Mode (Hands-Free Counting)
-- **Purpose:** Rapid physical inventory counts without touching the smartphone screen.
-- **Workflow:** The camera remains open continuously. Scanning an existing barcode identifies its corresponding row in Google Sheets, increments the numeric quantity column by `+1`, logs the current timestamp, vibrates, and presents a non-intrusive floating HUD banner with an 1,800ms debounce.
+### 3.1 Continuous Auto-Increment & Auto-Decrement Modes (Hands-Free Counting)
+- **Purpose:** Rapid physical inventory incoming/outgoing counts without touching the smartphone screen.
+- **Workflow:** The camera remains open continuously. Scanning an existing barcode identifies its corresponding row in Google Sheets, increments (`Auto +1`) or decrements (`Auto -1`) the numeric quantity column, logs the current timestamp, vibrates, and presents a non-intrusive floating HUD banner with an 1,800ms debounce. Also includes **1-tap spreadsheet templates** for instant setup.
 
 ### 3.2 View & Edit Mode
 - **Purpose:** In-depth product auditing and attribute updates.
@@ -56,6 +57,15 @@ Scanning is powered by Google ML Kit and AndroidX CameraX:
 - Displays the connected spreadsheet inside an optimized `LazyColumn` virtualized data grid (`SheetDataGrid`).
 - Handles large datasets (15,000 to 100,000+ rows) without lag or out-of-memory errors.
 - Displays sticky column headers, role indicators (Key, Display, Editable, AutoTimestamp), and a direct shortcut to open the document in Google Sheets.
+
+### 3.5 AI Photo-to-Table Import & Local Excel / CSV Export
+- **Purpose:** Digitize printed supplier price lists, packing slips, invoices, and multi-page paper stock sheets without manual typing.
+- **Workflow:** Capture or select up to **5 pages** per import. AI extracts column headers and structured rows in seconds.
+- **Flexible Destinations:**
+  - **Update Existing Sheet:** Maps extracted columns to your connected schema and flags `New`, `Match`, and `Check` rows by barcode/SKU key with `Add (+N)` or `Replace (=N)` quantity rules.
+  - **Create New Google Sheet:** Builds a ready-to-scan spreadsheet directly in Google Drive.
+  - **Local Excel (`.xlsx`) & `.csv` Export:** Export extracted tables immediately from the sign-in screen with **no Google sign-in required**.
+- **Guide:** https://scan2sheets.app/photo-table-to-google-sheets
 
 ---
 
@@ -86,7 +96,7 @@ SheetScan adapts to any spreadsheet layout without requiring users to rearrange 
 ## 6. Frequently Asked Questions (FAQ)
 
 ### Q: How does the free tier quota work?
-A: Every user receives 20 free barcode scans every single day, resetting automatically at midnight UTC. This provides a permanent free tier for light use, spot checks, and testing. For high-volume warehousing or continuous audits, SheetScan Pro provides unlimited scanning.
+A: Every user receives 20 free barcode scans every single day, resetting automatically at midnight UTC, plus 2 free lifetime trial AI Photo Imports (and unlimited local CSV/XLSX exports within those imports). For high-volume warehousing or continuous audits, SheetScan Pro provides unlimited barcode scanning and up to 150 AI Photo Imports per month.
 
 ### Q: Is my Google Sheets data safe?
 A: Yes. SheetScan communicates directly with Google's official APIs via OAuth tokens stored securely on your device. Your spreadsheet data never passes through or gets stored on external third-party servers.

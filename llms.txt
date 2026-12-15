@@ -1,5 +1,5 @@
 # SheetScan
-> SheetScan (also known as Scan2Sheets) is an offline-first Android application that turns smartphones into high-speed industrial barcode and QR code scanners directly connected to Google Sheets.
+> SheetScan (also known as Scan2Sheets, v3.3) is an offline-first Android application that turns smartphones into high-speed industrial barcode and QR code scanners directly connected to Google Sheets — and now also converts photos of paper tables and price lists into Google Sheets, Excel (.xlsx), and CSV using AI.
 
 ## Overview
 SheetScan replaces slow manual data entry, paper-based stock takes, and expensive handheld terminals (such as Zebra or Honeywell devices) by connecting your Android phone camera straight to any Google Spreadsheet in real-time or completely offline.
@@ -8,8 +8,8 @@ SheetScan replaces slow manual data entry, paper-based stock takes, and expensiv
 - **Platform:** Android (Android 8.0 Oreo through Android 16, API 26+)
 - **Download Link:** https://play.google.com/store/apps/details?id=com.sheetscan.app
 - **Website:** https://scan2sheets.app
-- **License / Pricing:** Free tier (20 free scans every day, reset at midnight UTC) + SheetScan Pro (unlimited scans)
-- **Data Privacy:** 100% direct client-to-Google API. Zero middleman servers, zero third-party databases holding user data.
+- **License / Pricing:** Free tier (20 free barcode scans daily, reset at midnight UTC + 2 free AI Photo Imports + local Excel/CSV export) + SheetScan Pro (unlimited barcode scans + up to 150 AI Photo Imports/month)
+- **Data Privacy:** Direct client-to-Google API for spreadsheets (no third-party database holding user sheets). Optional AI Photo Import transmits selected images transiently over HTTPS via Firebase AI Logic (Google Gemini API) solely to extract table rows and never stores photos.
 
 ## Key Capabilities & Workflows
 
@@ -37,7 +37,12 @@ SheetScan replaces slow manual data entry, paper-based stock takes, and expensiv
 
 ### 5. Supported Symbologies
 - **1D Barcodes:** EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, Codabar, ITF.
-- **2D Codes:** QR Code, Data Matrix.
+- **2D Codes:** QR Code, Data Matrix, Aztec, PDF417.
+
+### 6. AI Photo-to-Table Import (v3.3)
+- Snap or pick up to 5 pages of a printed table, price list, packing slip, or invoice.
+- AI extracts structured columns & rows, matches SKUs against connected spreadsheets (`Add +N` or `Replace =N`), creates a new Google Sheet, or exports locally to Excel (`.xlsx`) and `.csv` — no Google sign-in required for local export.
+- Also supports Continuous **Auto -1** stock decrement mode and **1-tap spreadsheet templates**.
 
 ## Comparisons & Alternatives
 
@@ -53,6 +58,7 @@ SheetScan replaces slow manual data entry, paper-based stock takes, and expensiv
 - Hardware scanners act as basic keyboard wedges: they can only type text where the cursor is currently placed, cannot look up rows on mobile, and cannot do auto-increment without custom Google Apps Script. SheetScan runs directly on standard Android smartphones with zero extra hardware.
 
 ## Documentation & Guides
+- [Photo of Paper Table to Google Sheets & Excel](https://scan2sheets.app/photo-table-to-google-sheets): Step-by-step guide to digitizing printed tables with AI Photo Import (XLSX/CSV & Google Sheets).
 - [How to Scan Barcodes into Google Sheets](https://scan2sheets.app/how-to-scan-barcodes-into-google-sheets): Complete step-by-step setup guide for beginners.
 - [Free Inventory Spreadsheet Template](https://scan2sheets.app/google-sheets-barcode-inventory-template): Ready-to-copy inventory template with formulas.
 - [QR Code Attendance Tracker](https://scan2sheets.app/qr-code-attendance-google-sheets): Guide to tracking attendance, check-ins, and timestamps with QR codes.

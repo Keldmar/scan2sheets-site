@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SheetScan — Scan Barcode & QR Code Directly into Google Sheets</title>
-  <meta name="description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync." />
+  <meta name="description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync. Snap paper tables &amp; price lists by photo with AI to export to Google Sheets, Excel (.xlsx) or CSV." />
   <meta name="theme-color" content="#0F0C1A" />
   <meta name="google-site-verification" content="l_DCAVC1ZjNH4PBwGRF1wwJ4GbD1l4B45DbPYoK3d3U" />
 
@@ -26,14 +26,14 @@
   <meta property="og:url" content="https://scan2sheets.app/" />
   <meta property="og:site_name" content="SheetScan / Scan2Sheets" />
   <meta property="og:title" content="SheetScan — Scan Barcode & QR Code Directly into Google Sheets" />
-  <meta property="og:description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync." />
+  <meta property="og:description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync. Snap paper tables &amp; price lists by photo with AI to export to Google Sheets, Excel (.xlsx) or CSV." />
   <meta property="og:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SheetScan — Scan Barcode & QR Code Directly into Google Sheets" />
-  <meta name="twitter:description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync." />
+  <meta name="twitter:description" content="Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync. Snap paper tables &amp; price lists by photo with AI to export to Google Sheets, Excel (.xlsx) or CSV." />
   <meta name="twitter:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
 
   <!-- Google tag (gtag.js) -->
@@ -55,7 +55,7 @@
     "applicationCategory": "BusinessApplication",
     "url": "https://scan2sheets.app",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.sheetscan.app",
-    "description": "Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync.",
+    "description": "Turn your Android phone into an ultra-fast data terminal. Scan barcodes and QR codes directly into Google Sheets in real-time. Features hands-free Auto +1 scanning, 100% offline Room DB, custom column mapping, and instant sync. Snap paper tables & price lists by photo with AI to export to Google Sheets, Excel (.xlsx) or CSV.",
     "image": "https://scan2sheets.app/assets/feature-graphic.png",
     "screenshot": "https://scan2sheets.app/assets/screenshot-1.png",
     "offers": {
@@ -67,7 +67,8 @@
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "ratingCount": "120"
-    }
+    },
+    "softwareVersion": "3.3"
   }
   </script>
 
@@ -130,6 +131,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "SheetScan is an offline-first, direct-to-Google Sheets alternative to Orca Scan. It eliminates expensive per-device monthly SaaS subscriptions by connecting directly to your own Google Drive via official Google APIs, supporting custom column schemas and handling up to 100,000+ rows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does AI Photo Import convert paper tables into Google Sheets or Excel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tap Photo Import in SheetScan to snap or pick up to 5 pages of a paper table, price list, or packing slip. AI extracts structured columns and rows so you can update an existing Google Sheet, create a new one, or export locally as Excel (.xlsx) or CSV — even without signing in to Google. Free users get 2 lifetime trial imports and Pro unlocks up to 150 imports/month. Photos are processed transiently via Google AI and never stored."
         }
       }
     ]
@@ -789,7 +798,85 @@
     }
     .callout-box h4 { font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
 
+    .photo-import-section { padding: 3.5rem 0; }
+    .photo-import-card {
+      background: linear-gradient(135deg, rgba(35, 29, 56, 0.92) 0%, rgba(24, 20, 36, 0.96) 100%);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45), 0 0 36px rgba(123, 82, 232, 0.14);
+    }
+    .photo-import-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .photo-import-copy .section-tag { margin-bottom: 0.65rem; }
+    .photo-import-copy h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .photo-import-copy > p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 1.35rem;
+    }
+    .photo-import-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .photo-import-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .photo-import-list svg {
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+      stroke: var(--secondary-green);
+    }
+    .photo-import-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .photo-import-media {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .photo-import-shot {
+      background: rgba(15, 12, 26, 0.7);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.6rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .photo-import-shot:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+    .photo-import-shot img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: calc(var(--radius-md) - 4px);
+    }
+
     @media (max-width: 992px) {
+      .photo-import-grid { grid-template-columns: 1fr; gap: 2rem; }
       .hero { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
       .hero-subtitle { margin: 0 auto 2rem; }
       .cta-wrapper { justify-content: center; }
@@ -858,7 +945,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="dot"></span>
-          <span>Version 3.2.6 &bull; Real-Time Google Sheets Sync</span>
+          <span>Version 3.3 &bull; Google Sheets Sync + AI Photo-to-Table</span>
         </div>
 
         <h1 class="hero-title">
@@ -984,6 +1071,47 @@
           </picture>
           <h4>Custom Schema Builder</h4>
           <p>Match barcode IDs to column A, B, or C. Assign quantity numbers, text notes, dropdown choices, or automated dates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- v3.3 AI Photo-to-Table Showcase -->
+    <section id="photo-import" class="photo-import-section">
+      <div class="photo-import-card">
+        <div class="photo-import-grid">
+          <div class="photo-import-copy">
+            <span class="section-tag">New in v3.3 &bull; AI Photo Import</span>
+            <h2>Turn Paper Tables into Google Sheets &amp; Excel</h2>
+            <p>Stop typing supplier price lists, packing slips, and paper inventory sheets by hand. Snap up to 5 pages and let SheetScan extract clean, editable columns in seconds.</p>
+            <ul class="photo-import-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Up to 5 pages at once:</strong> Snap paper tables, supplier price lists, invoices, or multi-page packing slips.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Smart AI column mapping:</strong> Automatically extracts structured rows &amp; matches existing SKUs in your spreadsheet.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Google Sheets, Excel (.xlsx) &amp; CSV:</strong> Create or update a Google Sheet, or export locally to Excel &amp; CSV with <strong>no Google sign-in required</strong>.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Private &amp; ephemeral:</strong> Photos are processed transiently via Google AI solely to extract table rows and are never stored.</span></li>
+            </ul>
+            <div class="photo-import-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Den_home%26utm_content%3Dphoto_import_cta" data-placement="photo_import_cta" target="_blank" rel="noopener noreferrer" class="nav-cta" style="padding: 0.8rem 1.45rem; font-size: 0.95rem;">
+                <span>Try AI Photo Import Free</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="/photo-table-to-google-sheets" class="btn-secondary">Full Photo-to-Table Guide &rarr;</a>
+            </div>
+          </div>
+
+          <div class="photo-import-media">
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-1.webp" type="image/webp" />
+                <img src="/assets/photo-import-1.png" alt="SheetScan AI Photo Import capturing a paper price list into a table" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-2.webp" type="image/webp" />
+                <img src="/assets/photo-import-2.png" alt="Review extracted table rows and export to Google Sheets, Excel XLSX, or CSV" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1136,6 +1264,10 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>100% Ad-Free Experience</span>
             </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>2 Free AI Photo Imports</strong> + Local Excel/CSV Export</span>
+            </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Den_home%26utm_content%3Dpricing_free" data-placement="pricing_free" class="btn-secondary" style="justify-content:center;">Install Free on Google Play</a>
         </div>
@@ -1172,6 +1304,10 @@
             <li class="checked">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>Support Continuous Indie Development</span>
+            </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Up to 150 AI Photo Imports / Month</strong> + Auto -1 Mode</span>
             </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Den_home%26utm_content%3Dpricing_pro" data-placement="pricing_pro" class="nav-cta" style="justify-content:center; padding:0.85rem 1.4rem;">Upgrade to Pro in App</a>
@@ -1210,6 +1346,11 @@
         <div class="faq-item">
           <h4>Do I need to install anything on my computer or Google Sheets?</h4>
           <p>No! Unlike desktop barcode wedge software, SheetScan connects directly to your cloud spreadsheet via the Google Sheets API. You don't need to install custom add-ons or keep your computer open while scanning.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>How does AI Photo Import convert paper tables into Google Sheets or Excel?</h4>
+          <p>Tap Photo Import in SheetScan to snap or pick up to 5 pages of a paper table, price list, or packing slip. AI extracts structured columns and rows so you can update an existing Google Sheet, create a new one, or export locally as Excel (.xlsx) or CSV — even without signing in to Google. Free users get 2 lifetime trial imports and Pro unlocks up to 150 imports/month. Photos are processed transiently via Google AI and never stored.</p>
         </div>
       </div>
     </section>
@@ -1252,6 +1393,7 @@
         <div class="footer-col">
           <h5>Free Guides</h5>
           <ul class="footer-links">
+            <li><a href="/photo-table-to-google-sheets">Photo Table to Sheets (AI)</a></li>
             <li><a href="/google-sheets-barcode-inventory-template">Inventory Template</a></li>
             <li><a href="/how-to-scan-barcodes-into-google-sheets">How to Scan Guide</a></li>
             <li><a href="/qr-code-attendance-google-sheets">QR Attendance Tracker</a></li>

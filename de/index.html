@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SheetScan — Barcode & QR-Scanner direkt in Google Tabellen</title>
-  <meta name="description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung." />
+  <meta name="description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung. Fotografieren Sie Papier-Tabellen &amp; Preislisten per KI direkt in Google Tabellen, Excel (.xlsx) oder CSV." />
   <meta name="theme-color" content="#0F0C1A" />
   <meta name="google-site-verification" content="l_DCAVC1ZjNH4PBwGRF1wwJ4GbD1l4B45DbPYoK3d3U" />
 
@@ -26,14 +26,14 @@
   <meta property="og:url" content="https://scan2sheets.app/de/" />
   <meta property="og:site_name" content="SheetScan / Scan2Sheets" />
   <meta property="og:title" content="SheetScan — Barcode & QR-Scanner direkt in Google Tabellen" />
-  <meta property="og:description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung." />
+  <meta property="og:description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung. Fotografieren Sie Papier-Tabellen &amp; Preislisten per KI direkt in Google Tabellen, Excel (.xlsx) oder CSV." />
   <meta property="og:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SheetScan — Barcode & QR-Scanner direkt in Google Tabellen" />
-  <meta name="twitter:description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung." />
+  <meta name="twitter:description" content="Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung. Fotografieren Sie Papier-Tabellen &amp; Preislisten per KI direkt in Google Tabellen, Excel (.xlsx) oder CSV." />
   <meta name="twitter:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
 
   <!-- Google tag (gtag.js) -->
@@ -55,7 +55,7 @@
     "applicationCategory": "BusinessApplication",
     "url": "https://scan2sheets.app",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.sheetscan.app",
-    "description": "Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung.",
+    "description": "Scannen Sie Barcodes und QR-Codes in Echtzeit direkt in Google Tabellen mit Ihrem Android-Smartphone. Kontinuierlicher Auto +1 Modus, 100% Offline-Betrieb und Direktsynchronisierung. Fotografieren Sie Papier-Tabellen & Preislisten per KI direkt in Google Tabellen, Excel (.xlsx) oder CSV.",
     "image": "https://scan2sheets.app/assets/feature-graphic.png",
     "screenshot": "https://scan2sheets.app/assets/screenshot-1.png",
     "offers": {
@@ -67,7 +67,8 @@
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "ratingCount": "120"
-    }
+    },
+    "softwareVersion": "3.3"
   }
   </script>
 
@@ -724,7 +725,85 @@
     }
     .callout-box h4 { font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
 
+    .photo-import-section { padding: 3.5rem 0; }
+    .photo-import-card {
+      background: linear-gradient(135deg, rgba(35, 29, 56, 0.92) 0%, rgba(24, 20, 36, 0.96) 100%);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45), 0 0 36px rgba(123, 82, 232, 0.14);
+    }
+    .photo-import-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .photo-import-copy .section-tag { margin-bottom: 0.65rem; }
+    .photo-import-copy h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .photo-import-copy > p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 1.35rem;
+    }
+    .photo-import-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .photo-import-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .photo-import-list svg {
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+      stroke: var(--secondary-green);
+    }
+    .photo-import-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .photo-import-media {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .photo-import-shot {
+      background: rgba(15, 12, 26, 0.7);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.6rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .photo-import-shot:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+    .photo-import-shot img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: calc(var(--radius-md) - 4px);
+    }
+
     @media (max-width: 992px) {
+      .photo-import-grid { grid-template-columns: 1fr; gap: 2rem; }
       .hero { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
       .hero-subtitle { margin: 0 auto 2rem; }
       .cta-wrapper { justify-content: center; }
@@ -792,7 +871,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="dot"></span>
-          <span>Version 3.2.6 &bull; Echtzeit-Synchronisierung mit Google Sheets</span>
+          <span>Version 3.3 &bull; Google Tabellen-Sync + KI Foto-zu-Tabelle</span>
         </div>
 
         <h1 class="hero-title">
@@ -927,6 +1006,46 @@
       </div>
     </section>
 
+    <!-- v3.3 AI Photo-to-Table Showcase -->
+    <section id="photo-import" class="photo-import-section">
+      <div class="photo-import-card">
+        <div class="photo-import-grid">
+          <div class="photo-import-copy">
+            <span class="section-tag">Neu in v3.3 &bull; KI-Fotoimport</span>
+            <h2>Papier-Tabellen per Foto in Google Tabellen &amp; Excel</h2>
+            <p>Sparen Sie sich das Abtippen von Preislisten, Lieferscheinen und Inventurlisten. Fotografieren Sie bis zu 5 Seiten – SheetScan erkennt Spalten und Zeilen in Sekunden.</p>
+            <ul class="photo-import-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Bis zu 5 Seiten gleichzeitig:</strong> Ideal für Papier-Tabellen, Lieferanten-Preislisten, Rechnungen und Lieferscheine.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Intelligentes Spalten-Mapping:</strong> Die KI extrahiert strukturierte Zeilen und gleicht vorhandene SKUs automatisch ab.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Google Tabellen, Excel (.xlsx) &amp; CSV:</strong> Bestehende Tabellen aktualisieren, neue erstellen oder lokal als Excel &amp; CSV exportieren – auch <strong>ohne Google-Login</strong>.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Sicher &amp; ohne Speicherung:</strong> Fotos werden temporär über Google AI nur zur Tabellenerkennung verarbeitet und niemals gespeichert.</span></li>
+            </ul>
+            <div class="photo-import-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dde_home%26utm_content%3Dphoto_import_cta" data-placement="photo_import_cta" target="_blank" rel="noopener noreferrer" class="nav-cta" style="padding: 0.8rem 1.45rem; font-size: 0.95rem;">
+                <span>KI-Fotoimport testen</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="photo-import-media">
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-1.webp" type="image/webp" />
+                <img src="/assets/photo-import-1.png" alt="SheetScan KI-Fotoimport erfasst eine gedruckte Preisliste als Tabelle" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-2.webp" type="image/webp" />
+                <img src="/assets/photo-import-2.png" alt="Erkannte Zeilen prüfen und nach Google Tabellen, Excel XLSX oder CSV exportieren" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="features" class="features-section">
       <div class="section-header">
         <span class="section-tag">Features</span>
@@ -1032,6 +1151,10 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>100% Ad-Free</span>
             </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>2 kostenlose KI-Fotoimporte</strong> + lokaler Excel/CSV-Export</span>
+            </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dde_home%26utm_content%3Dpricing_free" data-placement="pricing_free" class="btn-secondary" style="justify-content:center;">Google Play</a>
         </div>
@@ -1054,6 +1177,10 @@
             <li class="checked">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>Priority Background Sync</span>
+            </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Bis zu 150 KI-Fotoimporte / Monat</strong> + Auto -1 Modus</span>
             </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dde_home%26utm_content%3Dpricing_pro" data-placement="pricing_pro" class="nav-cta" style="justify-content:center; padding:0.85rem 1.4rem;">Upgrade to Pro in App</a>
@@ -1084,6 +1211,11 @@
           <p>Ja. Dank der lokalen Room SQLite-Datenbank können Sie in Tiefgaragen oder Lagerkellern scannen; die App gleicht alle Daten automatisch ab, sobald Empfang besteht.</p>
         </div>
     
+
+        <div class="faq-item">
+          <h4>Wie wandelt der KI-Fotoimport Papier-Tabellen in Google Tabellen oder Excel um?</h4>
+          <p>Tippen Sie in SheetScan auf Fotoimport und fotografieren Sie bis zu 5 Seiten einer Tabelle, Preisliste oder eines Lieferscheins. Die KI erkennt Spalten und Zeilen automatisch: Sie können eine bestehende Google Tabelle aktualisieren, eine neue anlegen oder lokal als Excel (.xlsx) bzw. CSV exportieren – sogar ohne Google-Login. Gratis sind 2 Test-Importe enthalten, Pro bietet bis zu 150 Importe/Monat. Fotos werden nur temporär über Google AI verarbeitet und nie gespeichert.</p>
+        </div>
       </div>
     </section>
   </main>

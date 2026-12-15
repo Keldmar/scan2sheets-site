@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SheetScan — Escáner de Código de Barras y QR a Google Sheets</title>
-  <meta name="description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea." />
+  <meta name="description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea. Toma fotos de tablas en papel y listas de precios con IA para pasarlas a Google Sheets, Excel (.xlsx) o CSV." />
   <meta name="theme-color" content="#0F0C1A" />
   <meta name="google-site-verification" content="l_DCAVC1ZjNH4PBwGRF1wwJ4GbD1l4B45DbPYoK3d3U" />
 
@@ -26,14 +26,14 @@
   <meta property="og:url" content="https://scan2sheets.app/es/" />
   <meta property="og:site_name" content="SheetScan / Scan2Sheets" />
   <meta property="og:title" content="SheetScan — Escáner de Código de Barras y QR a Google Sheets" />
-  <meta property="og:description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea." />
+  <meta property="og:description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea. Toma fotos de tablas en papel y listas de precios con IA para pasarlas a Google Sheets, Excel (.xlsx) o CSV." />
   <meta property="og:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SheetScan — Escáner de Código de Barras y QR a Google Sheets" />
-  <meta name="twitter:description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea." />
+  <meta name="twitter:description" content="Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea. Toma fotos de tablas en papel y listas de precios con IA para pasarlas a Google Sheets, Excel (.xlsx) o CSV." />
   <meta name="twitter:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
 
   <!-- Google tag (gtag.js) -->
@@ -55,7 +55,7 @@
     "applicationCategory": "BusinessApplication",
     "url": "https://scan2sheets.app",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.sheetscan.app",
-    "description": "Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea.",
+    "description": "Escanea códigos de barras y QR directamente a Google Sheets en tiempo real desde tu móvil Android. Modo Auto +1 continuo, 100% offline y sincronización instantánea. Toma fotos de tablas en papel y listas de precios con IA para pasarlas a Google Sheets, Excel (.xlsx) o CSV.",
     "image": "https://scan2sheets.app/assets/feature-graphic.png",
     "screenshot": "https://scan2sheets.app/assets/screenshot-1.png",
     "offers": {
@@ -67,7 +67,8 @@
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "ratingCount": "120"
-    }
+    },
+    "softwareVersion": "3.3"
   }
   </script>
 
@@ -724,7 +725,85 @@
     }
     .callout-box h4 { font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
 
+    .photo-import-section { padding: 3.5rem 0; }
+    .photo-import-card {
+      background: linear-gradient(135deg, rgba(35, 29, 56, 0.92) 0%, rgba(24, 20, 36, 0.96) 100%);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45), 0 0 36px rgba(123, 82, 232, 0.14);
+    }
+    .photo-import-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .photo-import-copy .section-tag { margin-bottom: 0.65rem; }
+    .photo-import-copy h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .photo-import-copy > p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 1.35rem;
+    }
+    .photo-import-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .photo-import-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .photo-import-list svg {
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+      stroke: var(--secondary-green);
+    }
+    .photo-import-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .photo-import-media {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .photo-import-shot {
+      background: rgba(15, 12, 26, 0.7);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.6rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .photo-import-shot:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+    .photo-import-shot img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: calc(var(--radius-md) - 4px);
+    }
+
     @media (max-width: 992px) {
+      .photo-import-grid { grid-template-columns: 1fr; gap: 2rem; }
       .hero { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
       .hero-subtitle { margin: 0 auto 2rem; }
       .cta-wrapper { justify-content: center; }
@@ -794,7 +873,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="dot"></span>
-          <span>Versión 3.2.6 &bull; Sincronización en Tiempo Real</span>
+          <span>Versión 3.3 &bull; Sincronización Google Sheets + Foto a Tabla IA</span>
         </div>
 
         <h1 class="hero-title">
@@ -929,6 +1008,46 @@
       </div>
     </section>
 
+    <!-- v3.3 AI Photo-to-Table Showcase -->
+    <section id="photo-import" class="photo-import-section">
+      <div class="photo-import-card">
+        <div class="photo-import-grid">
+          <div class="photo-import-copy">
+            <span class="section-tag">Nuevo en v3.3 &bull; Importación con Foto IA</span>
+            <h2>Convierte tablas de papel en Google Sheets y Excel</h2>
+            <p>Deja de copiar a mano listas de precios, albaranes o inventarios en papel. Haz hasta 5 fotos y SheetScan extraerá columnas y filas listas para editar en segundos.</p>
+            <ul class="photo-import-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Hasta 5 páginas seguidas:</strong> Captura tablas impresas, catálogos, facturas o albaranes de varias hojas.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Mapeo inteligente con IA:</strong> Detecta columnas y cruza automáticamente los SKU o códigos existentes en tu hoja.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Google Sheets, Excel (.xlsx) y CSV:</strong> Crea o actualiza una hoja de cálculo, o exporta localmente a Excel y CSV <strong>sin iniciar sesión en Google</strong>.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Privado y temporal:</strong> Las fotos se procesan de forma transitoria con Google AI solo para leer la tabla y nunca se almacenan.</span></li>
+            </ul>
+            <div class="photo-import-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Des_home%26utm_content%3Dphoto_import_cta" data-placement="photo_import_cta" target="_blank" rel="noopener noreferrer" class="nav-cta" style="padding: 0.8rem 1.45rem; font-size: 0.95rem;">
+                <span>Probar Foto a Tabla IA</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="photo-import-media">
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-1.webp" type="image/webp" />
+                <img src="/assets/photo-import-1.png" alt="Importación de tabla en papel con IA en SheetScan" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-2.webp" type="image/webp" />
+                <img src="/assets/photo-import-2.png" alt="Revisa las filas extraídas y exporta a Google Sheets, Excel XLSX o CSV" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="features" class="features-section">
       <div class="section-header">
         <span class="section-tag">Features</span>
@@ -1034,6 +1153,10 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>100% Ad-Free</span>
             </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>2 importaciones de foto con IA gratis</strong> + exportación Excel/CSV</span>
+            </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Des_home%26utm_content%3Dpricing_free" data-placement="pricing_free" class="btn-secondary" style="justify-content:center;">Google Play</a>
         </div>
@@ -1056,6 +1179,10 @@
             <li class="checked">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>Priority Background Sync</span>
+            </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Hasta 150 importaciones con IA / mes</strong> + modo Auto -1</span>
             </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Des_home%26utm_content%3Dpricing_pro" data-placement="pricing_pro" class="nav-cta" style="justify-content:center; padding:0.85rem 1.4rem;">Upgrade to Pro in App</a>
@@ -1086,6 +1213,11 @@
           <p>Sí. SheetScan cuenta con base de datos SQLite (Room). Puedes escanear en almacenes sin señal y la app sincronizará todo cuando recuperes la conexión.</p>
         </div>
     
+
+        <div class="faq-item">
+          <h4>¿Cómo funciona la importación de tablas desde foto con IA a Google Sheets o Excel?</h4>
+          <p>Abre Importar desde foto en SheetScan y toma hasta 5 fotos de una tabla en papel, lista de precios o factura. La IA extrae columnas y filas para actualizar tu Google Sheet, crear uno nuevo o exportar en Excel (.xlsx) y CSV incluso sin cuenta de Google. El plan gratuito incluye 2 pruebas y Pro ofrece hasta 150 al mes. Las imágenes se procesan temporalmente con Google AI y jamás se guardan.</p>
+        </div>
       </div>
     </section>
   </main>

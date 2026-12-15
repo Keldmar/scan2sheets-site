@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SheetScan — Scanner Code-barres & QR direct vers Google Sheets</title>
-  <meta name="description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe." />
+  <meta name="description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe. Prenez en photo vos tableaux papier et tarifs : l&#x27;IA les convertit vers Google Sheets, Excel (.xlsx) ou CSV." />
   <meta name="theme-color" content="#0F0C1A" />
   <meta name="google-site-verification" content="l_DCAVC1ZjNH4PBwGRF1wwJ4GbD1l4B45DbPYoK3d3U" />
 
@@ -31,14 +31,14 @@
   <meta property="og:url" content="https://scan2sheets.app/fr/" />
   <meta property="og:site_name" content="SheetScan / Scan2Sheets" />
   <meta property="og:title" content="SheetScan — Scanner Code-barres & QR direct vers Google Sheets" />
-  <meta property="og:description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe." />
+  <meta property="og:description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe. Prenez en photo vos tableaux papier et tarifs : l&#x27;IA les convertit vers Google Sheets, Excel (.xlsx) ou CSV." />
   <meta property="og:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SheetScan — Scanner Code-barres & QR direct vers Google Sheets" />
-  <meta name="twitter:description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe." />
+  <meta name="twitter:description" content="Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe. Prenez en photo vos tableaux papier et tarifs : l&#x27;IA les convertit vers Google Sheets, Excel (.xlsx) ou CSV." />
   <meta name="twitter:image" content="https://scan2sheets.app/assets/feature-graphic.png" />
 
   <!-- Google tag (gtag.js) -->
@@ -59,47 +59,56 @@
     "applicationCategory": "BusinessApplication",
     "url": "https://scan2sheets.app/fr/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.sheetscan.app",
-    "description": "Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe.",
+    "description": "Scannez des codes-barres et QR codes directement dans Google Sheets avec votre smartphone Android. Mode continu Auto +1, 100% hors ligne et synchronisation directe. Prenez en photo vos tableaux papier et tarifs : l'IA les convertit vers Google Sheets, Excel (.xlsx) ou CSV.",
     "image": "https://scan2sheets.app/assets/feature-graphic.png",
     "screenshot": "https://scan2sheets.app/assets/screenshot-1.png",
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
-    }
+    },
+    "softwareVersion": "3.3"
   }
   </script>
   <script type="application/ld+json">
   {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Comment fonctionne le quota gratuit ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chaque utilisateur dispose de 20 scans gratuits par jour (réinitialisés à minuit UTC), idéal pour tester ou gérer un petit stock. SheetScan Pro débloque les scans illimités."
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Comment fonctionne le quota gratuit ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chaque utilisateur dispose de 20 scans gratuits par jour (réinitialisés à minuit UTC), idéal pour tester ou gérer un petit stock. SheetScan Pro débloque les scans illimités."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mes données Google Sheets sont-elles sécurisées ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, à 100%. SheetScan communique directement avec votre Google Drive via l'API officielle Google Sheets (OAuth). Aucun serveur tiers ne stocke vos tableaux."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "SheetScan fonctionne-t-il sans internet ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Grâce au cache local SQLite (jusqu'à 100 000 lignes), vous scannez sans Wi-Fi ni 4G et vos modifications se synchronisent automatiquement dès le retour de la connexion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment l'import photo IA convertit-il un tableau papier en Google Sheets ou Excel ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sélectionnez l'import photo dans SheetScan et photographiez jusqu'à 5 pages d'un tableau papier, tarif ou bon de livraison. L'IA extrait colonnes et lignes pour créer un Google Sheet, mettre à jour une feuille existante ou exporter en Excel (.xlsx) et CSV sans connexion Google. 2 essais gratuits sont inclus et Pro débloque jusqu'à 150 imports/mois. Les photos sont traitées de façon éphémère et jamais conservées."
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Mes données Google Sheets sont-elles sécurisées ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, à 100%. SheetScan communique directement avec votre Google Drive via l'API officielle Google Sheets (OAuth). Aucun serveur tiers ne stocke vos tableaux."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "SheetScan fonctionne-t-il sans internet ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Grâce au cache local SQLite (jusqu'à 100 000 lignes), vous scannez sans Wi-Fi ni 4G et vos modifications se synchronisent automatiquement dès le retour de la connexion."
-      }
-    }
-  ]
-}
+    ]
+  }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -755,7 +764,85 @@
     }
     .callout-box h4 { font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
 
+    .photo-import-section { padding: 3.5rem 0; }
+    .photo-import-card {
+      background: linear-gradient(135deg, rgba(35, 29, 56, 0.92) 0%, rgba(24, 20, 36, 0.96) 100%);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45), 0 0 36px rgba(123, 82, 232, 0.14);
+    }
+    .photo-import-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .photo-import-copy .section-tag { margin-bottom: 0.65rem; }
+    .photo-import-copy h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .photo-import-copy > p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 1.35rem;
+    }
+    .photo-import-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .photo-import-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .photo-import-list svg {
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+      stroke: var(--secondary-green);
+    }
+    .photo-import-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .photo-import-media {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .photo-import-shot {
+      background: rgba(15, 12, 26, 0.7);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.6rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .photo-import-shot:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+    .photo-import-shot img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: calc(var(--radius-md) - 4px);
+    }
+
     @media (max-width: 992px) {
+      .photo-import-grid { grid-template-columns: 1fr; gap: 2rem; }
       .hero { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
       .hero-subtitle { margin: 0 auto 2rem; }
       .cta-wrapper { justify-content: center; }
@@ -818,7 +905,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="dot"></span>
-          <span>Version 3.2 &bull; Synchronisation directe Google Sheets</span>
+          <span>Version 3.3 &bull; Sync Google Sheets + Photo vers Tableau IA</span>
         </div>
 
         <h1 class="hero-title">
@@ -940,6 +1027,46 @@
       </div>
     </section>
 
+    <!-- v3.3 AI Photo-to-Table Showcase -->
+    <section id="photo-import" class="photo-import-section">
+      <div class="photo-import-card">
+        <div class="photo-import-grid">
+          <div class="photo-import-copy">
+            <span class="section-tag">Nouveau v3.3 &bull; Import Photo IA</span>
+            <h2>Transformez vos tableaux papier en Google Sheets et Excel</h2>
+            <p>Ne recopiez plus vos tarifs fournisseurs, bons de livraison ou fiches d'inventaire à la main. Photographiez jusqu'à 5 pages et laissez l'IA extraire des colonnes prêtes à l'emploi.</p>
+            <ul class="photo-import-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Jusqu'à 5 pages à la fois :</strong> Capturez tableaux papier, grilles tarifaires, factures ou bordereaux multipages.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Correspondance intelligente par IA :</strong> Extrait les lignes structurées et associe automatiquement les SKU déjà présents dans votre feuille.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Google Sheets, Excel (.xlsx) &amp; CSV :</strong> Créez ou mettez à jour un Google Sheet, ou exportez localement vers Excel et CSV <strong>sans compte Google</strong>.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Confidentialité totale :</strong> Les images sont traitées de manière éphémère via Google AI uniquement pour lire le tableau et ne sont jamais stockées.</span></li>
+            </ul>
+            <div class="photo-import-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dfr_home%26utm_content%3Dphoto_import_cta" data-placement="photo_import_cta" target="_blank" rel="noopener noreferrer" class="nav-cta" style="padding: 0.8rem 1.45rem; font-size: 0.95rem;">
+                <span>Essayer l'Import Photo IA</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="photo-import-media">
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-1.webp" type="image/webp" />
+                <img src="/assets/photo-import-1.png" alt="Import photo IA d&#x27;un tableau papier vers Google Sheets dans SheetScan" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+            <div class="photo-import-shot">
+              <picture>
+                <source srcset="/assets/photo-import-2.webp" type="image/webp" />
+                <img src="/assets/photo-import-2.png" alt="Vérification des lignes extraites et export vers Google Sheets, Excel XLSX ou CSV" width="506" height="900" loading="lazy" />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="features" class="features-section">
       <div class="section-header">
         <span class="section-tag">Fonctionnalités</span>
@@ -1032,6 +1159,10 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>100% Sans Publicité</span>
             </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>2 imports photo IA offerts</strong> + export local Excel/CSV</span>
+            </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dfr_home%26utm_content%3Dpricing_free" data-placement="pricing_free" class="btn-secondary" style="justify-content:center;">Google Play</a>
         </div>
@@ -1054,6 +1185,10 @@
             <li class="checked">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
               <span>Synchronisation cloud prioritaire</span>
+            </li>
+            <li class="checked">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Jusqu'à 150 imports photo IA / mois</strong> + mode Auto -1</span>
             </li>
           </ul>
           <a href="https://play.google.com/store/apps/details?id=com.sheetscan.app&amp;referrer=utm_source%3Dscan2sheets_site%26utm_medium%3Dweb%26utm_campaign%3Dfr_home%26utm_content%3Dpricing_pro" data-placement="pricing_pro" class="nav-cta" style="justify-content:center; padding:0.85rem 1.4rem;">Passer à Pro dans l'App</a>
@@ -1078,6 +1213,11 @@
         <div class="faq-item">
           <h4>SheetScan fonctionne-t-il sans internet ?</h4>
           <p>Oui. Grâce au cache local SQLite (jusqu'à 100 000 lignes), vous scannez sans Wi-Fi ni 4G et vos modifications se synchronisent automatiquement dès le retour de la connexion.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Comment l&#x27;import photo IA convertit-il un tableau papier en Google Sheets ou Excel ?</h4>
+          <p>Sélectionnez l&#x27;import photo dans SheetScan et photographiez jusqu&#x27;à 5 pages d&#x27;un tableau papier, tarif ou bon de livraison. L&#x27;IA extrait colonnes et lignes pour créer un Google Sheet, mettre à jour une feuille existante ou exporter en Excel (.xlsx) et CSV sans connexion Google. 2 essais gratuits sont inclus et Pro débloque jusqu&#x27;à 150 imports/mois. Les photos sont traitées de façon éphémère et jamais conservées.</p>
         </div>
       </div>
     </section>
